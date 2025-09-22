@@ -1,0 +1,1 @@
+g++ -o main main.cpp tay_nguyen_campaign.cpp -D__LOCAL_RUN=1 -I . -std=c++11 && ./main

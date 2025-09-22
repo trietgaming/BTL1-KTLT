@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "*.js": "javascript",
+        "*.jslib": "javascript",
+        "ostream": "cpp",
+        "system_error": "cpp",
+        "format": "cpp",
+        "xstring": "cpp",
+        "iostream": "cpp",
+        "cmath": "cpp",
+        "xlocale": "cpp",
+        "fstream": "cpp"
+    }
+}
